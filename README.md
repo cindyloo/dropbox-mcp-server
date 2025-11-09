@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides read access to Dropbox files with advanced search and content extraction capabilities.
 
+<a href="https://glama.ai/mcp/servers/@cindyloo/dropbox-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@cindyloo/dropbox-mcp-server/badge" alt="Dropbox Server MCP server" />
+</a>
+
 ## Features
 
 - **File Listing**: Browse files and folders in your Dropbox
